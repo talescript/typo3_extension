@@ -1,0 +1,33 @@
+page = PAGE
+page.10 = FLUIDTEMPLATE
+page.10 {
+  file.stdWrap.cObject = CASE
+  file.stdWrap.cObject {
+	key.data = pagelayout
+
+	default = TEXT
+	default.value = EXT:talescript/Resources/Private/Templates/PageView/Main.html
+
+  pagets_frontendtemplate = TEXT
+  pagets_frontendtemplate.value = EXT:talescript/Resources/Private/Templates/PageView/Main.html
+  }
+
+  layoutRootPaths {
+    10 = EXT:talescript/Resources/Private/Layouts/
+  }
+
+	partialRootPaths {
+    10 = EXT:talescript/Resources/Private/Partials/
+  }
+
+  templateRootPaths {
+    10 = EXT:talescript/Resources/Private/Templates/
+  }
+
+  dataProcessing {
+    10 = page-content
+    10.as = content
+    20 = menu
+    20.as = mainMenu
+  }
+}

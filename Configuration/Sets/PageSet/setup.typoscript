@@ -1,0 +1,3 @@
+@import './TypoScript/page.typoscript'
+@import './TypoScript/setup.typoscript'
+@import './TypoScript/*.typoscript'

@@ -1,0 +1,19 @@
+{
+    "name": "talescript/frontend",
+    "type": "typo3-cms-extension",
+    "description": "frontend package",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "typo3/cms-core": "^12.4 || ^13.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Talescript\\Frontend\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "talescript_frontend"
+        }
+    }
+}
